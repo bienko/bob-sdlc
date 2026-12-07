@@ -17,24 +17,24 @@ Before diving into the hands-on modules, complete the following registration and
 
 Before installing the demo application, you need an authenticated **IBM Bob account**. There are two registration paths to obtain one— as well as a shortcut if you already have access —and the few minutes you spend now, choosing the right one, can save you a great deal of time later.
 
-| | TRIAL | INTERNAL |
-|--|-------|----------|
-| **Audience** | Anyone, including Business Partners (and IBMers using a personal email) | IBMers only |
-| **Approval time** | Under 10 minutes | 24+ hours |
-| **Access duration** | 1 month | Indefinite |
-| **Bobcoin balance** | 40 Bobcoins | 100 Bobcoins (tied to your w3id) |
-| **Registration email** | Must use a **non-IBM** email address | Your IBM w3id |
+| | TECHZONE ENTITLEMENT | INTERNAL |
+|--|----------------------|----------|
+| **Audience** | Business Partners | IBMers only |
+| **Approval time** | Roughly 5 minutes (the reservation moves to `Ready`) | 24+ hours |
+| **Access duration** | The reservation window you choose; renewable with a new request | Indefinite |
+| **Bobcoin balance** | Shown on the *Subscription* tab of the Bob dashboard | 100 Bobcoins (tied to your w3id) |
+| **Sign-in identity** | Your IBMid (the one used on IBM Technology Zone) | Your IBM w3id |
 
 !!! warning "WHICH PATH SHOULD I CHOOSE?"
 
-    - **IBM REGULAR EMPLOYEES: <a href="https://bienko.github.io/bob-cobol-java/setup/#iii-ibmers-internal-registration" target="_blank">"Internal" registration</a>**
-    - **BUSINESS PARTNERS: <a href="https://bienko.github.io/bob-cobol-java/setup/#iv-business-partners-trial-registration" target="_blank">"Trial" registration</a>**
-    
-    **Trial account registration** is the right choice if you are under time constraints, are a Business Partner, or have previously maxed out your Bobcoin balance. *(IBMers may use the Trial as well, though Internal is the official recommendation.)* Its 40 Bobcoins are more than enough to complete this lab, and access lasts a month — ample time, and easily renewed by creating another Trial account.
-    
-    **Internal account registration** is the right choice if you are an IBMer, aren't in a rush, and would like to keep exploring Bob beyond this lab. Note that the 100-Bobcoin balance is tied to your w3id, so if you have exhausted it elsewhere, that limit still applies here.
-    
-    **Already have IBM Bob?** Skip both registration paths entirely and jump ahead to *Installing the COBOL demo app*. This assumes you have already installed and authenticated IBM Bob prior to this course.
+    - **IBM REGULAR EMPLOYEES: [Internal registration](#iii-ibmers-internal-registration)**
+    - **BUSINESS PARTNERS: [IBM Technology Zone entitlement](#iv-business-partners-ibm-technology-zone-entitlement)**
+
+    **Internal registration** is the route for IBM regular employees. It grants a general-purpose IBM Bob account tied to your w3id, with a 100-Bobcoin balance that is shared with any other Bob work you do under that identity. If you have exhausted it elsewhere, that limit still applies here.
+
+    **IBM Technology Zone entitlement** is the route for Business Partners. A reservation request provisions an *IBM Bob Enterprise* entitlement against your IBMid within minutes, for a window that you choose when you submit the request.
+
+    **Already have IBM Bob?** Skip both registration paths and jump ahead to section *v*, [Download the lab assets](#v-download-the-lab-assets). Any authenticated IBM Bob account can complete this lab.
 
 ---
 
@@ -185,60 +185,130 @@ The Internal registration path is the appropriate route for IBM regular employee
 
 ---
 
-## **iv. Business Partners: Trial registration**
+## **iv. Business Partners: IBM Technology Zone entitlement**
 
-The Trial path provides fast access, a fresh balance of 40 Bobcoins, and is open to the widest audience (**Business Partners included**). Access lapses after one month, which is more than enough time to complete this lab.
-
----
-
-1. Begin at the **Free Trial** sign-up page:
-
-    !!! note ""
-        **<a href="https://bob.ibm.com/trial?utm_source=skills_network&utm_content=in_lab_content_link&utm_id=Lab-Demonstration+Guide+%5BBob+L3%5D-v1_1777325986" target="_blank">https://bob.ibm.com/trial?utm_source=skills_network&utm_content=in_lab_content_link&utm_id=Lab-Demonstration+Guide+%5BBob+L3%5D-v1_1777325986</a>**
-
-    <p align="left">
-    <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/9699a649-967f-4cee-bf00-fb8886593230/File_5fab9c0e6ec844468d55bc0fbb6068a0_text_export.jpeg" alt="" width="600" />
-    </p>
+Business Partners register for IBM Bob through **IBM Technology Zone**, which provisions an *IBM Bob Enterprise* entitlement against your IBMid. The same TechZone collection also serves the *Premium Package* entitlements (for i, for Z, and for Java); only the Enterprise entitlement is needed for this lab.
 
 ---
 
-2. Check the inbox of the email you registered with, which should arrive nearly instantly.
+1. Requests for IBM Bob Enterprise entitlements are made via **IBM Technology Zone**. Visit the following collection to begin the process:
 
-    **Copy the 7-digit verification code** and return to the open IBM Bob Free Trial tab.
+    !!! warning ""
+        **URL: <a href="https://techzone.ibm.com/collection/bob-business-partner-enablement/environments" target="_blank">https://techzone.ibm.com/collection/bob-business-partner-enablement/environments</a>**
 
-    <p align="left">
-    <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/da3da06a-332e-4cff-9210-132d57bb5105/File_c6e3f07a4b53461eb544c15fe97d481e_text_export.jpeg" alt="" width="600" />
-    </p>
+    From the left-hand side of the page, click the **Environments** tab.
 
----
-
-3. Enter the **7-digit verification code** and press **Submit**.
-
-    <p align="left">
-    <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/db9a2037-191d-460d-b878-0c85c4e47a48/File_97578b7fa56a4200a1e0a5b24d72a532_text_export.jpeg" alt="" width="600" />
-    </p>
+    ![](_attachments/partners-IBMi-1.png){ width="600" }
 
 ---
 
-4. After submitting, you will be redirected to a confirmation page. Wait a few seconds until *"Your trial is ready!"* appears, then press **Access your trial now.**
+2. Four options will be available:
 
-    <p align="left">
-    <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/c68a3a22-c0bc-438a-8e34-d4104f28a63a/File_f1514396a0b34233a1373d266940ebad_text_export.jpeg" alt="" width="600" />
-    </p>
+    - *Request entitlement for IBM Bob Enterprise*
+    - Request entitlement for IBM Bob Premium Package for i
+    - Request entitlement for IBM Bob Premium Package for Z
+    - Request entitlement for IBM Bob Premium Package for Java
 
----
+    Click the **Reserve it** button below the *Request entitlement for IBM Bob Enterprise* tile.
 
-5. You will land on the *"Download Bob"* page. **Download** IBM Bob for your respective operating system. It follows the simple GUI-based install process you would expect of most desktop applications.
-
-    <p align="left">
-    <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/a3344aac-2163-47ac-bba8-c461fe475d3c/File_64dccede130d413ab4870fb9697e9fb4_text_export.jpeg" alt="" width="600" />
-    </p>
+    ![](_attachments/partners-IBMi-2.png){ width="600" }
 
 ---
 
-6. Once IBM Bob has finished installing, **open IBM Bob** (if it has not opened already).
+3. *Step 1: General* of the configuration process will ask you to specify a **Name** and **Description** for your reservation. When ready, click **Next** in the bottom-right corner to continue.
 
-    Then press **Log in to Bob**.
+    ![](_attachments/partners-IBMi-3.png){ width="600" }
+
+---
+
+4. *Step 2: Business purpose* must be set to **Learning**. When ready, click **Next** to continue.
+
+---
+
+5. *Step 3: Deployment* will ask you to specify the **Geography** for your deployment. Select the data center location that is closest to you. When ready, click **Next** to continue.
+
+    ![](_attachments/partners-IBMi-5.png){ width="600" }
+
+---
+
+6. *Step 4: Scheduling* will ask you to specify the go-live and termination dates for your entitlement. Choose a window that comfortably covers the time you expect to spend on this lab. If the entitlement lapses before you finish, you can submit a new request using these same instructions. When ready, click **Next** to continue.
+
+    ![](_attachments/partners-IBMi-6.png){ width="600" }
+
+---
+
+7. *Step 5: Configure* can be left **blank** (default state of *"There is nothing to configure here."*) When ready, click **Next** to continue.
+
+    ![](_attachments/partners-IBMi-7.png){ width="600" }
+
+---
+
+8. *Step 6: Review and submit* will ask you to review your configuration settings before submitting the request. Scroll down through your reservation details and, if you approve, check the **I agree to IBM Technology Zone's terms & conditions and user security policies.** box at the bottom of the page. When ready, click **Submit** to initiate the reservation request.
+
+    ![](_attachments/partners-IBMi-8.png){ width="600" }
+
+---
+
+9. The web browser will redirect automatically to IBM Technology Zone's *My requests* dashboard. From this page, you can monitor and track the progression of your reservation request as it moves from `Scheduled` to `Provisioning` to `Ready`. **Wait** until the request is marked as `Ready` before advancing.
+
+    Average deployment times are roughly **`5 minutes`** or less.
+
+    ![](_attachments/partners-IBMz-9a.png){ width="600" }
+
+    ![](_attachments/partners-IBMz-9b.png){ width="600" }
+
+    ![](_attachments/partners-IBMz-9c.png){ width="600" }
+
+---
+
+10. When the reservation is `Ready`, you will receive an email to your inbox providing you with a link to the environment **and** the same details will also be accessible via the *My requests* dashboard (where you were tracking the reservation request).
+
+    Click either the **View your request** link in the email body *OR* click the arrow to the left of your reservation name on the *My requests* dashboard to expand details about the request.
+
+    ![](_attachments/partners-IBMz-10.png){ width="600" }
+
+    ![](_attachments/partners-IBMz-11.png){ width="600" }
+
+---
+
+11. Both links will direct to the IBM Bob dashboard:
+
+    !!! warning ""
+        **URL:** **<a href="https://bob.ibm.com/admin" target="_blank">https://bob.ibm.com/admin</a>**
+
+    Authenticate and log in using your **IBMid** — the same one you used to sign in to IBM Technology Zone. The entitlement you just requested is associated with it.
+
+---
+
+12. The web browser will redirect to a welcome splash screen reading *"Welcome [your username]!"* where you are prompted to **Choose workspace**.
+
+    If you previously registered for IBM Bob by another route (such as a *Free Trial*), the default option below this may display text such as `Free Trial` or something else entirely.
+
+    - Click the box below **Choose workspace** to open a drop-down menu
+    - Your request via IBM Technology Zone will have added a new option to this list, similar to `TECHZONE-BobathonV2 (us-east)`: this is your newly-provisioned IBM Bob Enterprise entitlement
+    - Select the `TECHZONE-...` option as your workspace and then continue with the login
+
+    !!! warning "EXACT WORDING VARIES BY REGION"
+        The label of the workspace depends on the geography you selected in *Step 5* and may not read exactly as it does in the screen capture. Look for the option prefixed with `TECHZONE`.
+
+    ![](_attachments/partners-IBMz-12.png){ width="600" }
+
+---
+
+13. The web browser will automatically load into the IBM Bob dashboard.
+
+    - Verify in the top-left corner that the `TECHZONE-...` workspace is selected for **Organization**
+    - Click the **Subscription** tab to view your plan type and seat count, as well as your Bobcoin balance
+
+---
+
+14. If the Bob IDE is not yet installed on your machine, **<a href="https://bob.ibm.com/download" target="_blank">download and install</a>** it now. Select the version that matches your operating system.
+
+    ![](_attachments/setup-v2-1.png){ width="600" }
+
+---
+
+15. Open the Bob IDE and press **Log in to Bob**.
 
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/823f4c70-03dd-4452-b24b-50480c73112c/File_880f1ea2136e4d1b96c1f5c9f3f9b39d_text_export.jpeg" alt="" width="600" />
@@ -246,15 +316,11 @@ The Trial path provides fast access, a fresh balance of 40 Bobcoins, and is open
 
 ---
 
-7. Press **Allow** on the pop-up window.
+16. Press **Allow** on the pop-up window, followed by **Open** on the subsequent pop-up window.
 
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/3d0178cf-b6e7-430d-83b0-c743985dac0e/File_6ed4e34559254ec1ba55dbbde5ff524b_text_export.jpeg" alt="" width="600" />
     </p>
-
----
-
-8. Press **Open** on the subsequent pop-up window.
 
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/84967b1a-441e-4566-a534-259aadd68ed3/File_a13363f84f5f4e62bc077b0703d5227e_text_export.jpeg" alt="" width="600" />
@@ -262,7 +328,7 @@ The Trial path provides fast access, a fresh balance of 40 Bobcoins, and is open
 
 ---
 
-9. On the IBM Verify sign-in page, expand the *"Choose an option"* drop-down and press **IBMid.**
+17. On the IBM Verify sign-in page, expand the *"Choose an option"* drop-down and press **IBMid.** Sign in with the same IBMid that you used on IBM Technology Zone.
 
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/78b54a7a-6edf-417f-b14a-e4f7407858aa/File_8ba4dc1789ee451f867f3ec45530e014_text_export.jpeg" alt="" width="600" />
@@ -270,29 +336,43 @@ The Trial path provides fast access, a fresh balance of 40 Bobcoins, and is open
 
 ---
 
-10. You should be redirected to an **"Authentication Successful!"** screen.
+18. You should be redirected to an **"Authentication Successful!"** screen.
 
-    Afterward, **return to the tab with IBM Bob open.**
+    Afterward, **return to the tab with IBM Bob open** and press **Open** on the new window that has appeared on the IBM Bob screen. Look to the Agentic Sidebar — the window for entering prompts has opened. You have now successfully accessed your authenticated IBM Bob account.
 
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/568d1073-3c7e-422a-92f8-1a0a015e3d3a/File_15d119df77ee4384a003ea73832c2588_text_export.jpeg" alt="" width="600" />
     </p>
 
----
-
-11. Press **Open** on the new window that has appeared on the IBM Bob screen.
-
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/08b3f0b4-6d25-4191-b130-7b16f68b5857/File_eb57339049244ac58cf539fcd8ec5b7e_text_export.jpeg" alt="" width="600" />
     </p>
 
----
-
-12. Look to the Agentic Sidebar — the window for entering prompts has opened. You have now successfully accessed your authenticated IBM Bob account.
-
     <p align="left">
     <img src="https://colony-recorder.s3.amazonaws.com/files/2026-04-27/bed46d69-8811-430c-88ee-4f4582357f13/File_d1a0c6a0088b4f448fbeb1f3cfd4c67e_text_export.jpeg" alt="" width="600" />
     </p>
+
+---
+
+19. One last check binds the IDE to your entitlement. Look towards the bottom-right corner of the Bob IDE interface. Along the bottom edge of the interface there will be an interactable button labelled **Bob Settings** — click this button to open the *Settings* panel.
+
+    ![](_attachments/partners-IBMz-16.png){ width="600" }
+
+---
+
+20. From the *Settings* panel, make sure the **General** tab (left side) is the one being displayed.
+
+    - Locate the **Team** setting, which by default at this stage might be set to `Trial` or some other variation
+    - Click the name of your **Team** to pull open a drop-down menu
+    - Select the `TECHZONE-...` option to connect the IDE to your IBM Bob Enterprise entitlement
+
+    ![](_attachments/partners-IBMz-17.png){ width="600" }
+
+    ![](_attachments/partners-IBMz-18.png){ width="600" }
+
+---
+
+With IBM Bob authenticated and bound to your entitlement, continue to section *v* to download the lab assets.
 
 ---
 
@@ -304,31 +384,29 @@ The Trial path provides fast access, a fresh balance of 40 Bobcoins, and is open
 
     - **Node.js 20 LTS or newer** — <a href="https://nodejs.org/en/download" target="_blank">Download</a>
     - **Git 2.30+** — <a href="https://git-scm.com/downloads" target="_blank">Download</a>
+    - **GitHub CLI (`gh`)** — <a href="https://cli.github.com" target="_blank">Download</a>, then run `gh auth login` and sign in with the personal account described below
 
-    `npm` is bundled with Node.js. A GitHub account is required for **Part 2 | Evolve**.
+    `npm` is bundled with Node.js.
 
-With IBM Bob authenticated, the final piece of setup is a local copy of the *finance dashboard* starter repository — the shared baseline that every module in this lab builds upon. It contains the workshop docs, the pull request template, the CI workflow scaffold, and an empty project structure ready for Bob to populate.
+!!! warning "A PERSONAL GITHUB.COM ACCOUNT IS REQUIRED FOR PART 2"
+    **Part 2 | Evolve** publishes the application to a repository under your own account on **github.com**, where the issue, the CI workflow and the pull request live. A free personal account is sufficient, and the repository can be public or private. IBM GitHub Enterprise (github.ibm.com) is not used anywhere in this lab, so neither an account there nor a VPN connection is required. Create the github.com account now if you do not already have one; the GitHub CLI above is what lets Bob read the issue you will open in Part 2.
+
+With IBM Bob authenticated, the final piece of setup is a local copy of the *finance dashboard* starter workspace — the shared baseline that every module in this lab builds upon. It contains the workshop docs, the pull request template, the CI workflow scaffold, and an empty project structure ready for Bob to populate. It arrives as a ZIP file from IBM Seismic and is deliberately not yet a git repository: initializing version control and publishing the code are part of the work in **Part 2 | Evolve**.
 
 ---
 
-1. Open a new **Terminal** window within the Bob IDE by either navigating to **Terminal** > **New Terminal** from the top-line task bar, or by pressing the ++ctrl+shift+grave++ shortcut on your keyboard.
+1. Download the **Github SDLC Automation** starter workspace from IBM Seismic:
 
-    Copy the following instruction and execute inside the Terminal console (hit the ++return++ key) to clone the `github-sdlc-automation` Project contents (containing all of the lab assets for this lab) from GitHub onto your local machine: 
-
-    ``` bash
-    git clone -b github-sdlc-automation https://github.ibm.com/kkamil-ibm/bobl3.git
-    ```
-
-    !!! warning "TROUBLESHOOTING: Unable to access GitHub"
-        If you are unable to clone the repository from GitHub, or want to skip linking your personal GitHub account to the IBM enterprise GitHub organization, you can download and extract the same assets from Seismic:
-
+    !!! warning ""
         **URL: <a href="https://ibm.seismic.com/Link/Content/DCgb3D6pGjqW984MF2PJPTWFdVgP" target="_blank">https://ibm.seismic.com/Link/Content/DCgb3D6pGjqW984MF2PJPTWFdVgP</a>**
-    
-    ![](_attachments/setup-v-1.png)
+
+    Extract the ZIP file into your home (user-profile) folder, so that the extracted `Github SDLC Automation` folder sits directly beneath it. On Windows, right-click the file and choose **Extract All...**; on macOS, double-click it.
 
 ---
 
-2. Next, change into the `Github SDLC Automation` directory by copying & pasting into the Terminal console the command that **matches your operating system**, then press ++enter++ to execute:
+2. Open a new **Terminal** window within the Bob IDE by either navigating to **Terminal** > **New Terminal** from the top-line task bar, or by pressing the ++ctrl+shift+grave++ shortcut on your keyboard.
+
+    Change into the `Github SDLC Automation` directory by copying & pasting into the Terminal console the command that **matches your operating system**, then press ++enter++ to execute:
 
     ??? quote "MAC OR LINUX"
         ``` bash
@@ -343,7 +421,7 @@ With IBM Bob authenticated, the final piece of setup is a local copy of the *fin
 
 3. Finally, click the **Explorer** tab (++ctrl+shift+e++) from the left-hand side of the Bob IDE.
 
-    - Next, click **Open Folder** and locate the `Github SDLC Automation` directory that was cloned in the previous step — most likely within your home or user-profile directory
+    - Next, click **Open Folder** and locate the `Github SDLC Automation` directory that you extracted in *Step 1* — most likely within your home or user-profile directory
     - Double-click on the directory or press **Open**
     - If prompted, click **"Yes, I trust the authors"**
 
@@ -354,7 +432,7 @@ With IBM Bob authenticated, the final piece of setup is a local copy of the *fin
 **Setup is complete:** IBM Bob has been successfully authenticated and the project contents are now open within the Bob IDE. You are ready to begin the hands-on work and watch Bob operate inside a production-style delivery workflow, exactly as it would within a client's real project.
 
 !!! note ""
-    *The journey proceeds through six phases of construction:*
+    *The hands-on work proceeds through six phases of construction:*
 
     **Application scaffolding.** Use IBM Bob to analyze the repository and propose a structured build plan, generate a React application skeleton with clear folder boundaries, create reusable chart card components, and set up a service layer for external data.
 

@@ -771,6 +771,10 @@
 <li>Click <strong>Approve once</strong></li>
 <li>Bob resolves the request from repository context, restates it in engineering terms, and produces a <strong>Todo List</strong> that plans the work end to end</li>
 </ul>
+<div class="admonition note">
+<p class="admonition-title">HOW BOB READS THE ISSUE</p>
+<p>Bob has no connection to GitHub of its own. It reads issue <code>#1</code> through the GitHub CLI you authenticated during Setup, typically with a command such as <code>gh issue view 1</code>, which it will ask you to approve. If <code>gh</code> is missing or signed out, Bob falls back to the request as worded in the prompt above, which restates the issue closely enough for this lab. For a real engagement that fallback is not acceptable, so confirm that the <code>gh</code> call appears in the session before you approve anything else.</p>
+</div>
 <table>
 <thead>
 <tr>

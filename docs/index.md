@@ -121,7 +121,7 @@ This workshop follows a realistic GitHub-driven delivery workflow. Rather than g
 | **<a href="https://bienko.github.io/bob-sdlc/evolve-1/" target="_blank">Part 2: Evolve</a>** | Deliver enhancements through GitHub | Push the app to GitHub, open an issue for a new feature, let Bob analyze the request, implement the change, validate it, and prepare a merge-ready pull request |
 
 !!! note ""
-    Take note of the shape of this journey and how it relates to the topics covered within the <a href="https://ibm.github.io/bob-l3/" target="_blank">**Climbing the AI Maturity Curve with IBM Bob**</a> Level 3 curriculum.
+    The two parts of this lab map directly onto the <a href="https://ibm.github.io/bob-l3/" target="_blank">**Climbing the AI Maturity Curve with IBM Bob**</a> Level 3 curriculum.
     
     - **<a href="https://bienko.github.io/bob-sdlc/build-1/" target="_blank">Part 1 | Build</a>** is the plan-first delegation rhythm of **<a href="https://ibm.github.io/bob-l3/delegate/2-1/" target="_blank">Module 2 | Delegate</a>** applied at project scale — an implementation plan is agreed, then approved sub-task by sub-task, with Bob working autonomously between the gates.
     - **<a href="https://bienko.github.io/bob-sdlc/evolve-1/" target="_blank">Part 2 | Evolve</a>** operates at the far right of the curve, **<a href="https://ibm.github.io/bob-l3/scale/4-1/" target="_blank">Module 4 | Scale & Extend</a>** — Bob's reach extends outward into GitHub itself (issues, CI, pull requests), while your control concentrates at the moments that matter most: the requirements gate, the push, and the merge. The instrument is unchanged from the previous course; what changes here is that the delivery loop itself becomes the workbench.

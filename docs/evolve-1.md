@@ -14,11 +14,9 @@ The finance dashboard from **<a href="https://bienko.github.io/bob-sdlc/build-1/
 Modern delivery treats GitHub as that workspace. An issue is opened, a branch is created, code is written, tests run, a pull request is reviewed, and something is merged. *Part 2* of this hands-on lab places IBM Bob inside that loop. Before Bob can fetch an issue or prepare a pull request, however, the repository has to exist in two places: locally as an initialized git repository, and on GitHub.com as the shared remote.
 
 !!! warning "PUBLISH TO YOUR *OWN* GITHUB REPOSITORIES"
-    A **personal** GitHub.com account is required for this module and the rest of **Part 2 | Evolve**. 
-    
-    If your personal GitHub account is already linked to the IBM GitHub enterprise account, you can still publish code to repositories under your own (*personal*) account. However, you will encounter restrictions on what you can commit and publish to the *IBM GitHub* repositories — as only approved contributors are able to commit to such endpoints.
+    A **personal** account on **github.com** is required for this module and the rest of **Part 2 | Evolve**, together with the GitHub CLI you authenticated during Setup. IBM GitHub Enterprise (github.ibm.com) plays no part in this lab, so neither an account there nor a VPN connection is needed.
 
-    To publish code for the purposes of **Part 2 | Evolve**, you will need to ensure that code is committed via your personal repositories, *not* the IBM repositories. The repository can be public or private. Bob's workflow is identical either way.
+    If your personal GitHub account happens to be linked to the IBM GitHub Enterprise organization, that changes nothing here. You can still publish to repositories under your own account, and you should. Only approved contributors can commit to IBM repositories, and the workflow ahead depends on you owning the repository together with its Issues and its Actions. The repository can be public or private. Bob's workflow is identical either way.
 
 In this module, you will:
 

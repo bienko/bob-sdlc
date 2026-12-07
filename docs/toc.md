@@ -30,7 +30,7 @@
 - [1. Before you begin](setup.md#i-before-you-begin)
 - [2. Choosing how to access Bob](setup.md#ii-choosing-how-to-access-bob)
 - [3. IBMers: Internal registration](setup.md#iii-ibmers-internal-registration)
-- [4. Business Partners: Trial registration](setup.md#iv-business-partners-trial-registration)
+- [4. Business Partners: IBM Technology Zone entitlement](setup.md#iv-business-partners-ibm-technology-zone-entitlement)
 - [5. Download the lab assets](setup.md#v-download-the-lab-assets)
 - [6. Next steps](setup.md#vi-next-steps)
 

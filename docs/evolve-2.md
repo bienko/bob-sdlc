@@ -55,6 +55,9 @@ Pay attention to how Bob grounds each phase in repository context (the issue tex
     - Click **Approve once**
     - Bob resolves the request from repository context, restates it in engineering terms, and produces a **Todo List** that plans the work end to end
 
+    !!! note "HOW BOB READS THE ISSUE"
+        Bob has no connection to GitHub of its own. It reads issue `#1` through the GitHub CLI you authenticated during Setup, typically with a command such as `gh issue view 1`, which it will ask you to approve. If `gh` is missing or signed out, Bob falls back to the request as worded in the prompt above, which restates the issue closely enough for this lab. For a real engagement that fallback is not acceptable, so confirm that the `gh` call appears in the session before you approve anything else.
+
     | SUB-TASK | OBJECTIVES |
     | -------- | ---------- |
     | **Sub-Task 1** | Add `customSymbol` and `setCustomSymbol` to `dashboardStore` |

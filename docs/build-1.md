@@ -386,7 +386,7 @@ Before moving on, spend a few minutes exploring the generated project in the Exp
 - The test files already stubbed for the data layer and one rendering path
 
 !!! tip "BEFORE YOU MOVE ON"
-    You can continue to tinker with the scaffold if you wish — but be mindful that every prompt consumes tokens, and larger scaffolds tend to burn more than you'd expect. Your account's token budget will only reset monthly for IBMers, and trial accounts will expire once the budget is exhausted. Save exploration for after the core lab flow is complete.
+    You can continue to tinker with the scaffold if you wish — but be mindful that every prompt consumes tokens, and larger scaffolds tend to burn more than you'd expect. Your account's token budget resets monthly for IBMers, and a Technology Zone entitlement ends with its reservation window. Save exploration for after the core lab flow is complete.
 
 Every file here traces back to a sub-task in the plan you just walked through. That traceability is what makes the codebase easy for Bob (and for you) to evolve in **<a href="https://bienko.github.io/bob-sdlc/evolve-1/" target="_blank">Part 2 | Evolve</a>**.
 
